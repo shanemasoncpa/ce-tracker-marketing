@@ -1,0 +1,27 @@
+---
+const APP_URL = 'https://ce-tracker.up.railway.app';
+---
+
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-surface-200">
+  <nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2 text-xl font-bold text-brand-700">
+      <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="32" height="32" rx="8" fill="currentColor"/>
+        <path d="M9 16.5L13.5 21L23 11" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      CE Tracker
+    </a>
+    <div class="hidden md:flex items-center gap-8 text-sm font-medium text-surface-700">
+      <a href="#features" class="hover:text-brand-600 transition-colors">Features</a>
+      <a href="#designations" class="hover:text-brand-600 transition-colors">Designations</a>
+      <a href="#how-it-works" class="hover:text-brand-600 transition-colors">How It Works</a>
+      <a href="#faq" class="hover:text-brand-600 transition-colors">FAQ</a>
+    </div>
+    <a
+      href={APP_URL + '/register'}
+      class="bg-brand-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-brand-700 transition-colors shadow-sm"
+    >
+      Start Free
+    </a>
+  </nav>
+</header>
