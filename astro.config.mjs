@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://cetracker.app',
+  site: 'https://celogbook.com',
   vite: {
     plugins: [tailwindcss()]
   },

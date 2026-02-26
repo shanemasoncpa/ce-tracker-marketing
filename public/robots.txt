@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cetracker.app/sitemap-index.xml
+Sitemap: https://celogbook.com/sitemap-index.xml

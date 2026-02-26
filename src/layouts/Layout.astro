@@ -7,8 +7,8 @@ interface Props {
 }
 
 const {
-  title = 'CE Tracker — Free Continuing Education Tracking for Financial Professionals',
-  description = 'Track CE credits across 17 designations including CFP, CPA, CFA, and EA. Free forever. No credit card required.'
+  title = 'CE Logbook — Free Continuing Education Tracking for Financial Professionals',
+  description = 'CE Logbook helps financial professionals log CE credits across 17 designations including CFP, CPA, CFA, and EA. Chart your course to compliance. Free forever.'
 } = Astro.props;
 ---
 
@@ -31,7 +31,7 @@ const {
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={Astro.url.href} />
-    <meta property="og:site_name" content="CE Tracker" />
+    <meta property="og:site_name" content="CE Logbook" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -42,7 +42,7 @@ const {
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      "name": "CE Tracker",
+      "name": "CE Logbook",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
       "offers": {
